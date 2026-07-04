@@ -35,16 +35,19 @@ SDI-приложение на Qt для управления бронирова�
 | F1 | Справка |
 
 ## Структура проекта
+
+```
 HotelBooking/
-├── HotelBooking.pro # основной проект
-├── test.pro # проект тестов
-├── main.cpp # точка входа
-├── MainWindow.h # главное окно
+├── HotelBooking.pro          # основной проект
+├── test.pro                  # проект тестов
+├── main.cpp                  # точка входа
+├── MainWindow.h              # главное окно
 ├── MainWindow.cpp
-├── BookingModel.h # модель данных
+├── BookingModel.h            # модель данных
 ├── BookingModel.cpp
-├── test_bookingmodel.cpp # unit-тесты
+├── test_bookingmodel.cpp     # unit-тесты
 └── README.md
+```
 
 ## Сборка
 
