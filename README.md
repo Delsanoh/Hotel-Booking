@@ -54,7 +54,7 @@ make
 ./HotelBooking
 ```
 
-##Тесты
+## Тесты
 ```bash
 qmake test.pro
 make
